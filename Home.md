@@ -1,0 +1,4 @@
+Welcome to the vscode-config wiki!
+
+token：2d8f9d9d4831b278724b855279e5a70df917d986
+gist-id：3bb112d0eb938483dc7cc4d28233af77
